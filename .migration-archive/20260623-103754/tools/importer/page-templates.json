@@ -1,0 +1,117 @@
+{
+  "metadata": {
+    "projectType": "xwalk"
+  },
+  "templates": [
+    {
+      "name": "homepage",
+      "urls": ["https://wknd-trendsetters.site/"],
+      "representativeUrl": "https://wknd-trendsetters.site/",
+      "coverageGaps": [],
+      "description": "WKND Trendsetters homepage: hero with image collage, featured story columns, image gallery cards, testimonial tabs, latest articles cards, FAQ accordion, and CTA banner.",
+      "blocks": [
+        {
+          "name": "section-hero",
+          "instances": ["#main-content > header.section.secondary-section"],
+          "section": "secondary"
+        },
+        {
+          "name": "hero-collage",
+          "instances": ["#main-content > header.section.secondary-section > .container > .grid-layout"]
+        },
+        {
+          "name": "columns-feature",
+          "instances": ["#main-content > section.section:nth-of-type(1) > .container > .grid-layout"]
+        },
+        {
+          "name": "section-image-gallery",
+          "instances": ["#main-content > section.section.secondary-section:nth-of-type(2)"],
+          "section": "secondary"
+        },
+        {
+          "name": "cards-gallery",
+          "instances": ["#main-content > section.section.secondary-section:nth-of-type(2) .grid-layout.desktop-4-column.grid-gap-sm"]
+        },
+        {
+          "name": "tabs-testimonial",
+          "instances": ["#main-content > section.section:nth-of-type(3) .tabs-wrapper"]
+        },
+        {
+          "name": "section-latest-articles",
+          "instances": ["#main-content > section.section.secondary-section:nth-of-type(4)"],
+          "section": "secondary"
+        },
+        {
+          "name": "cards-article",
+          "instances": ["#main-content > section.section.secondary-section:nth-of-type(4) .grid-layout.desktop-4-column.grid-gap-md"]
+        },
+        {
+          "name": "accordion-faq",
+          "instances": ["#main-content > section.section:nth-of-type(5) .faq-list"]
+        },
+        {
+          "name": "hero-cta",
+          "instances": ["#main-content > section.section.inverse-section > .container > .grid-layout"]
+        }
+      ],
+      "sections": [
+        {
+          "id": "hero",
+          "name": "Hero",
+          "selector": "#main-content > header.section.secondary-section",
+          "style": "secondary",
+          "blocks": ["hero-collage"],
+          "defaultContent": []
+        },
+        {
+          "id": "featured-story",
+          "name": "Featured Story",
+          "selector": "#main-content > section.section:nth-of-type(1)",
+          "style": null,
+          "blocks": ["columns-feature"],
+          "defaultContent": []
+        },
+        {
+          "id": "image-gallery",
+          "name": "Image Gallery",
+          "selector": "#main-content > section.section.secondary-section:nth-of-type(2)",
+          "style": "secondary",
+          "blocks": ["cards-gallery"],
+          "defaultContent": ["#main-content > section.section.secondary-section:nth-of-type(2) .utility-text-align-center.utility-margin-bottom-8rem"]
+        },
+        {
+          "id": "testimonial-tabs",
+          "name": "Testimonial Tabs",
+          "selector": "#main-content > section.section:nth-of-type(3)",
+          "style": null,
+          "blocks": ["tabs-testimonial"],
+          "defaultContent": []
+        },
+        {
+          "id": "latest-articles",
+          "name": "Latest Articles",
+          "selector": "#main-content > section.section.secondary-section:nth-of-type(4)",
+          "style": "secondary",
+          "blocks": ["cards-article"],
+          "defaultContent": ["#main-content > section.section.secondary-section:nth-of-type(4) .utility-text-align-center"]
+        },
+        {
+          "id": "faq",
+          "name": "FAQ",
+          "selector": "#main-content > section.section:nth-of-type(5)",
+          "style": null,
+          "blocks": ["accordion-faq"],
+          "defaultContent": ["#main-content > section.section:nth-of-type(5) .grid-layout > div:first-child"]
+        },
+        {
+          "id": "cta-banner",
+          "name": "CTA Banner",
+          "selector": "#main-content > section.section.inverse-section",
+          "style": null,
+          "blocks": ["hero-cta"],
+          "defaultContent": []
+        }
+      ]
+    }
+  ]
+}

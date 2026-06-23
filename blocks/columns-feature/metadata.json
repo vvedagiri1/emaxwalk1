@@ -1,0 +1,37 @@
+{
+  "variantName": "columns-feature",
+  "baseBlock": "columns",
+  "version": "1.0.0",
+  "created": "2026-06-23T10:08:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://wknd-trendsetters.site/",
+    "originPage": "WKND Trendsetters homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "feature",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "image column + text column (breadcrumbs + heading + meta)",
+    "buttonCount": 0,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "featured story / article callouts pairing one image with descriptive text",
+      "side-by-side image + rich text sections"
+    ],
+    "notSuitableFor": [
+      "uniform grids of repeating items (use cards)",
+      "interactive content panels"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/index", "/us/en"],
+    "reuseCount": 2,
+    "lastUsed": "2026-06-23T10:42:00.000Z"
+  }
+}

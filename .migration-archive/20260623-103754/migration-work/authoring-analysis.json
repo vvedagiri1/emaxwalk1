@@ -1,0 +1,176 @@
+{
+  "url": "https://wknd-trendsetters.site/",
+  "template": "homepage",
+  "documentPath": "/index",
+  "philosophy": "David's Model - minimize blocks, prefer default content for plain text, use Block Collection content models. Section hints from visual-trees.json mark all content sections as 'block'; intro text sequences within multi-sequence sections remain default content.",
+  "sections": [
+    {
+      "id": "hero",
+      "order": 1,
+      "selector": "#main-content > header.section.secondary-section",
+      "hint": "block",
+      "backgroundAnalysis": "Light/off-white (secondary-section) solid background with visible section padding; content is a two-column hero (text + image collage), not full-bleed.",
+      "sectionMetadata": { "keep": true, "style": "secondary" },
+      "sectionMetadataReason": "Single-block section, but it carries a distinct secondary-section background tone applied at the section container level rather than within the hero artwork.",
+      "sequences": [
+        {
+          "id": "hero-1",
+          "description": "Large heading, subheading, two CTA buttons alongside a 3-image vertical collage",
+          "decision": "block",
+          "blockName": "hero-collage",
+          "blockVariant": "hero-collage",
+          "reason": "Hint is 'block'. High-impact intro with title + subheading + CTAs and a multi-image collage requires the hero structure; matches Hero block purpose."
+        }
+      ]
+    },
+    {
+      "id": "featured-story",
+      "order": 2,
+      "selector": "#main-content > section.section:nth-of-type(1)",
+      "hint": "block",
+      "backgroundAnalysis": "Default white background, standard section padding.",
+      "sectionMetadata": { "keep": false },
+      "sectionMetadataReason": "Single-block section on default white background with no distinct styling; nothing to encode in section-metadata.",
+      "sequences": [
+        {
+          "id": "featured-story-1",
+          "description": "Side-by-side large image and a text column (breadcrumbs, H2 heading, author/date/read-time meta)",
+          "decision": "block",
+          "blockName": "columns-feature",
+          "blockVariant": "columns-feature",
+          "reason": "Hint is 'block'. Side-by-side image + general text layout is a classic two-column arrangement; matches Columns block purpose (flexible side-by-side content) rather than repeatable Cards."
+        }
+      ]
+    },
+    {
+      "id": "image-gallery",
+      "order": 3,
+      "selector": "#main-content > section.section.secondary-section:nth-of-type(2)",
+      "hint": "block",
+      "backgroundAnalysis": "Light (secondary-section) background with section padding. Multi-sequence section, so section-metadata retained.",
+      "sectionMetadata": { "keep": true, "style": "secondary" },
+      "sectionMetadataReason": "Multiple sequences (intro text + grid); section styling applies to all content, so keep section-metadata.",
+      "sequences": [
+        {
+          "id": "image-gallery-intro",
+          "description": "Centered H2 heading and supporting paragraph",
+          "decision": "default-content",
+          "reason": "Plain heading + paragraph an author can simply type. Centering is a section/CSS concern."
+        },
+        {
+          "id": "image-gallery-grid",
+          "description": "Responsive grid of 8 square images, image-only per item",
+          "decision": "block",
+          "blockName": "cards-gallery",
+          "blockVariant": "cards-gallery",
+          "reason": "Repeating grid of distinct image items needs structure. Cards block (image-only usage) fits a uniform image grid better than a free-form columns layout."
+        }
+      ]
+    },
+    {
+      "id": "testimonial-tabs",
+      "order": 4,
+      "selector": "#main-content > section.section:nth-of-type(3)",
+      "hint": "block",
+      "backgroundAnalysis": "Default white background, standard padding.",
+      "sectionMetadata": { "keep": false },
+      "sectionMetadataReason": "Single-block section on default white background; the tabs block provides its own visual treatment and no distinct section background is present.",
+      "sequences": [
+        {
+          "id": "testimonial-tabs-1",
+          "description": "Tabbed interface: 4 switchable panels (person image + name + role + quote), tab menu of avatar+name buttons",
+          "decision": "block",
+          "blockName": "tabs-testimonial",
+          "blockVariant": "tabs-testimonial",
+          "reason": "Hint is 'block'. Interactive switchable content panels are the exact purpose of the Tabs block (obvious match)."
+        }
+      ]
+    },
+    {
+      "id": "latest-articles",
+      "order": 5,
+      "selector": "#main-content > section.section.secondary-section:nth-of-type(4)",
+      "hint": "block",
+      "backgroundAnalysis": "Light (secondary-section) background with padding. Multi-sequence section.",
+      "sectionMetadata": { "keep": true, "style": "secondary" },
+      "sectionMetadataReason": "Multiple sequences (intro text + cards grid); keep section-metadata for the section background.",
+      "sequences": [
+        {
+          "id": "latest-articles-intro",
+          "description": "Centered H2 heading and supporting paragraph",
+          "decision": "default-content",
+          "reason": "Plain heading + paragraph; author types it normally."
+        },
+        {
+          "id": "latest-articles-cards",
+          "description": "Grid of 4 article cards (image + category tag + date + title), each linking to an article",
+          "decision": "block",
+          "blockName": "cards-article",
+          "blockVariant": "cards-article",
+          "reason": "Distinct, repeatable article items with image + text in a uniform grid is the canonical Cards use case (obvious match)."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "order": 6,
+      "selector": "#main-content > section.section:nth-of-type(5)",
+      "hint": "block",
+      "backgroundAnalysis": "Default white background, standard padding. Multi-sequence section.",
+      "sectionMetadata": { "keep": false },
+      "sectionMetadataReason": "Default white background; intro text + accordion both sit on plain background, nothing distinct to encode.",
+      "sequences": [
+        {
+          "id": "faq-intro",
+          "description": "H2 heading and subheading",
+          "decision": "default-content",
+          "reason": "Plain heading + subheading; author types it normally."
+        },
+        {
+          "id": "faq-accordion",
+          "description": "Four expandable question-and-answer pairs",
+          "decision": "block",
+          "blockName": "accordion-faq",
+          "blockVariant": "accordion-faq",
+          "reason": "Expandable Q&A pairs are the exact purpose of the Accordion block (obvious match)."
+        }
+      ]
+    },
+    {
+      "id": "cta-banner",
+      "order": 7,
+      "selector": "#main-content > section.section.inverse-section",
+      "hint": "block",
+      "backgroundAnalysis": "Dark (inverse-section) full-bleed background IMAGE with overlay; overlay text and single button sit edge-to-edge on the image.",
+      "sectionMetadata": { "keep": false },
+      "sectionMetadataReason": "Single-block section whose dark appearance comes from a full-bleed background image owned by the banner/hero block itself, not from section container styling. Per Step 3e, skip section-metadata.",
+      "sequences": [
+        {
+          "id": "cta-banner-1",
+          "description": "Full-width banner with background image, overlay, heading, subheading, and one CTA button",
+          "decision": "block",
+          "blockName": "hero-cta",
+          "blockVariant": "hero-cta",
+          "reason": "Hint is 'block'. Full-width banner with a background image, headline and single CTA matches the Hero block purpose (background image + title + subheading + CTA)."
+        }
+      ]
+    }
+  ],
+  "blockStructures": {
+    "hero": "Block Collection Hero: 1 column, up to 3 rows. Row 1 = block name. Row 2 = background image (optional). Row 3 = title + subheading + CTA (richtext).",
+    "columns": "Block Collection Columns: first row = block name; second row = N cells (one per column); each cell holds text/images. Used here as 2 columns (image | text).",
+    "cards": "Block Collection Cards: each subsequent row = one card with 2 cells (image cell + text cell). For image-only gallery, text cell is empty.",
+    "tabs": "Block Collection Tabs: 2 columns, multiple rows; each row = tab label (cell 1) + tab content (cell 2, richtext incl. image/heading/text).",
+    "accordion": "Block Collection Accordion: 2 columns, multiple rows; each row = title cell + content cell."
+  },
+  "blocksUsed": ["hero-collage", "columns-feature", "cards-gallery", "tabs-testimonial", "cards-article", "accordion-faq", "hero-cta"],
+  "variantMapping": {
+    "hero (section 1 / intro)": "hero-collage",
+    "columns (section 2 / featured story)": "columns-feature",
+    "cards (section 3 / image gallery)": "cards-gallery",
+    "tabs (section 4 / testimonials)": "tabs-testimonial",
+    "cards (section 5 / latest articles)": "cards-article",
+    "accordion (section 6 / FAQ)": "accordion-faq",
+    "hero (section 7 / CTA banner)": "hero-cta"
+  }
+}
