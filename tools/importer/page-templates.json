@@ -1,0 +1,84 @@
+{
+  "metadata": {
+    "projectType": "xwalk"
+  },
+  "templates": [
+    {
+      "name": "homepage",
+      "urls": ["https://wknd.site/us/en.html"],
+      "representativeUrl": "https://wknd.site/us/en.html",
+      "coverageGaps": [],
+      "description": "WKND Adventures & Travel homepage (AEM Core Components): hero carousel, featured-article teaser, recent-articles image list, climbing teaser, and adventures image list.",
+      "blocks": [
+        {
+          "name": "carousel-hero",
+          "instances": ["main.container.responsivegrid > div.cmp-container > div.aem-Grid > div.carousel.cmp-carousel--hero"]
+        },
+        {
+          "name": "columns-feature",
+          "instances": ["main.cmp-layout-container--fixed:nth-of-type(1) > div.cmp-container > div.aem-Grid > div.teaser.cmp-teaser--featured"]
+        },
+        {
+          "name": "cards-article",
+          "instances": [
+            "main.cmp-layout-container--fixed:nth-of-type(1) > div.cmp-container > div.aem-Grid > div.image-list.list",
+            "main.cmp-layout-container--fixed:nth-of-type(2) > div.cmp-container > div.aem-Grid > div.image-list.list"
+          ]
+        },
+        {
+          "name": "hero-cta",
+          "instances": ["main.container.responsivegrid > div.cmp-container > div.aem-Grid > div.teaser.cmp-teaser--hero.cmp-teaser--imagebottom"]
+        }
+      ],
+      "sections": [
+        {
+          "id": "rc2",
+          "name": "Hero carousel",
+          "selector": "main.container.responsivegrid > div.cmp-container > div.aem-Grid > div.carousel.cmp-carousel--hero",
+          "style": null,
+          "blocks": ["carousel-hero"],
+          "defaultContent": []
+        },
+        {
+          "id": "rc3",
+          "name": "Featured Article",
+          "selector": "main.cmp-layout-container--fixed:nth-of-type(1) > div.cmp-container > div.aem-Grid > div.teaser.cmp-teaser--featured",
+          "style": null,
+          "blocks": ["columns-feature"],
+          "defaultContent": []
+        },
+        {
+          "id": "rc5",
+          "name": "Recent Articles",
+          "selector": "main.cmp-layout-container--fixed:nth-of-type(1) > div.cmp-container > div.aem-Grid > div.image-list.list",
+          "style": null,
+          "blocks": ["cards-article"],
+          "defaultContent": [
+            "main.cmp-layout-container--fixed:nth-of-type(1) div.title.cmp-title--underline:nth-of-type(2)",
+            "main.cmp-layout-container--fixed:nth-of-type(1) div.button.cmp-button--primary",
+            "main.cmp-layout-container--fixed:nth-of-type(1) div.title.cmp-title--underline:nth-of-type(6)"
+          ]
+        },
+        {
+          "id": "rc9",
+          "name": "Climbing New Zealand",
+          "selector": "main.container.responsivegrid > div.cmp-container > div.aem-Grid > div.teaser.cmp-teaser--hero.cmp-teaser--imagebottom",
+          "style": null,
+          "blocks": ["hero-cta"],
+          "defaultContent": []
+        },
+        {
+          "id": "rc11",
+          "name": "Adventures",
+          "selector": "main.cmp-layout-container--fixed:nth-of-type(2) > div.cmp-container > div.aem-Grid > div.image-list.list",
+          "style": null,
+          "blocks": ["cards-article"],
+          "defaultContent": [
+            "main.cmp-layout-container--fixed:nth-of-type(2) div.title",
+            "main.cmp-layout-container--fixed:nth-of-type(2) div.button.cmp-button--primary"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "sites": {
+    "emaxwalk1": {
+      "previewOrg": "vvedagiri1",
+      "previewSite": "emaxwalk1",
+      "contentHostUrl": "author-p192602-e1993005.adobeaemcloud.com",
+      "aemSitePath": "/content/ema-xwalk",
+      "aemAssetsFolderPath": "/content/dam/ema-xwalk",
+      "aemSiteName": "ema-xwalk",
+      "aemSiteTitle": "ema-xwalk",
+      "baseUrl": "https://wknd-trendsetters.site/",
+      "libraryUrl": "https://main--sta-xwalk-boilerplate--aemysites.aem.page/tools/sidekick/library.json"
+    }
+  },
+  "type": "xwalk"
+}

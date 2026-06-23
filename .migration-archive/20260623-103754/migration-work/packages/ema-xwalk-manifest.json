@@ -1,0 +1,14 @@
+{
+  "siteName": "ema-xwalk",
+  "siteContentPath": "/content/ema-xwalk",
+  "assetDamPath": "/content/dam/ema-xwalk",
+  "baseUrl": "https://wknd-trendsetters.site/",
+  "pages": [
+    {
+      "jcrPath": "/content/ema-xwalk/nav",
+      "sourceUrl": "https://wknd-trendsetters.site/nav"
+    }
+  ],
+  "images": [],
+  "createdAt": "2026-06-23T10:32:24.035Z"
+}

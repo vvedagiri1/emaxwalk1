@@ -1,0 +1,181 @@
+{
+  "url": "https://wknd-trendsetters.site/",
+  "template": "homepage",
+  "representativeUrl": "https://wknd-trendsetters.site/",
+  "documentPath": "/index",
+  "notes": "Navbar (rc1) and footer (rc9) are auto-populated header/footer and excluded from content section analysis. Content sections live within #main-content. Section hints come from migration-work/visual-trees.json; all content sections are hinted as 'block'.",
+  "sections": [
+    {
+      "id": "hero",
+      "order": 1,
+      "selector": "#main-content > header.section.secondary-section",
+      "hint": "block",
+      "styling": "secondary-section (light/off-white background); two-column layout: text block (h1 + subheading + 2 buttons) on one side, vertical collage of 3 images on the other",
+      "sequences": [
+        {
+          "id": "hero-1",
+          "description": "Large H1 heading 'Fresh looks, bold stories, real life', a subheading paragraph, and two call-to-action buttons (See case / All stories), shown alongside a vertical collage of three lifestyle images",
+          "contentSummary": {
+            "heading": "Fresh looks, bold stories, real life",
+            "subheading": "Dive into our latest style adventures—see how young trendsetters own every moment, from courtside to the dance floor.",
+            "buttons": ["See case", "All stories"],
+            "images": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "featured-story",
+      "order": 2,
+      "selector": "#main-content > section.section:nth-of-type(1)",
+      "hint": "block",
+      "styling": "default (white) background; two-column layout: large 3x2 image on one side, text block (breadcrumbs, H2, author + date + read-time meta) on the other",
+      "sequences": [
+        {
+          "id": "featured-story-1",
+          "description": "Side-by-side layout with a large featured image and a text column containing breadcrumbs (Home > Case studies), an H2 heading, and author/date/read-time meta",
+          "contentSummary": {
+            "image": "Thrilling adventure spots",
+            "breadcrumbs": ["Home", "Case studies"],
+            "heading": "Fresh looks, bold moves, real stories",
+            "author": "Taylor Brooks",
+            "date": "June 12, 2024",
+            "readTime": "4 min read"
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-gallery",
+      "order": 3,
+      "selector": "#main-content > section.section.secondary-section:nth-of-type(2)",
+      "hint": "block",
+      "styling": "secondary-section (light background); centered intro (H2 + paragraph) above a 4-column desktop / 2-column tablet / 1-column mobile grid of 8 square (1x1) images",
+      "sequences": [
+        {
+          "id": "image-gallery-intro",
+          "description": "Centered H2 heading 'Style in every snapshot' with a supporting paragraph",
+          "contentSummary": {
+            "heading": "Style in every snapshot",
+            "paragraph": "Peek the latest looks in action"
+          }
+        },
+        {
+          "id": "image-gallery-grid",
+          "description": "A responsive grid of 8 square images with no accompanying text per item",
+          "contentSummary": {
+            "imageCount": 8,
+            "layout": "desktop-4-column",
+            "perItem": "image only"
+          }
+        }
+      ]
+    },
+    {
+      "id": "testimonial-tabs",
+      "order": 4,
+      "selector": "#main-content > section.section:nth-of-type(3)",
+      "hint": "block",
+      "styling": "default (white) background; tabbed interface with 4 switchable panels, each panel showing a large image plus a name, role, and quote; tab menu rendered as 4 avatar+name buttons",
+      "sequences": [
+        {
+          "id": "testimonial-tabs-1",
+          "description": "Tab navigation with four switchable content panels. Each panel contains a person image, name, role, and testimonial quote; the tab menu shows each person's avatar, name, and role",
+          "contentSummary": {
+            "tabCount": 4,
+            "people": [
+              { "name": "Alex Rivera", "role": "Streetwear Enthusiast" },
+              { "name": "Taylor Kim", "role": "Casual Style Blogger" },
+              { "name": "Jordan Ellis", "role": "Trend Spotter" },
+              { "name": "Morgan Blake", "role": "Party Scene Curator" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "latest-articles",
+      "order": 5,
+      "selector": "#main-content > section.section.secondary-section:nth-of-type(4)",
+      "hint": "block",
+      "styling": "secondary-section (light background); centered intro (H2 + paragraph) above a 4-column grid of article cards, each with image, category tag, date, and heading; each card is a link",
+      "sequences": [
+        {
+          "id": "latest-articles-intro",
+          "description": "Centered H2 heading 'Latest articles' with a supporting paragraph",
+          "contentSummary": {
+            "heading": "Latest articles",
+            "paragraph": "Fresh looks, bold moves"
+          }
+        },
+        {
+          "id": "latest-articles-cards",
+          "description": "A grid of 4 article cards, each with an image, a category tag, a date, and a title heading; each card links to an article",
+          "contentSummary": {
+            "cardCount": 4,
+            "perItem": "image + tag + date + heading",
+            "cards": [
+              { "tag": "Casual Cool", "date": "May 12", "title": "Tennis style, redefined" },
+              { "tag": "Beach Vibes", "date": "May 10", "title": "Sunkissed and effortless" },
+              { "tag": "Night Out", "date": "May 8", "title": "Party fits that pop" },
+              { "tag": "Sport Mode", "date": "May 5", "title": "Game on, style up" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "order": 6,
+      "selector": "#main-content > section.section:nth-of-type(5)",
+      "hint": "block",
+      "styling": "default (white) background; two-column layout: intro text (H2 + subheading) on one side, expandable FAQ list (4 details/summary items) on the other",
+      "sequences": [
+        {
+          "id": "faq-intro",
+          "description": "H2 heading 'Got questions? We've got answers.' and a subheading",
+          "contentSummary": {
+            "heading": "Got questions? We've got answers.",
+            "subheading": "Fashion FAQs, answered fast"
+          }
+        },
+        {
+          "id": "faq-accordion",
+          "description": "Four expandable question-and-answer pairs (native details/summary)",
+          "contentSummary": {
+            "itemCount": 4,
+            "questions": [
+              "How do I spot the latest trends?",
+              "Can I share my own outfit pics?",
+              "Where do you find your style inspo?",
+              "How can I join your community?"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cta-banner",
+      "order": 7,
+      "selector": "#main-content > section.section.inverse-section",
+      "hint": "block",
+      "styling": "inverse-section (dark); full-bleed background image with overlay; centered/left-aligned overlay text (H1 heading, subheading, single inverse button)",
+      "sequences": [
+        {
+          "id": "cta-banner-1",
+          "description": "Full-width banner with a background image, overlay, large heading, subheading, and a single call-to-action button",
+          "contentSummary": {
+            "heading": "Fresh looks, bold stories, real life",
+            "subheading": "Dive into our latest case study: see how young trendsetters rock new brands from courtside to the dance floor. Discover the style, the vibe, and the impact—one story at a time.",
+            "button": "See more",
+            "backgroundImage": true
+          }
+        }
+      ]
+    }
+  ],
+  "blockInventory": {
+    "local": ["cards", "columns", "hero", "fragment", "header", "footer"],
+    "blockCollection": ["tabs", "accordion", "cards", "carousel", "columns", "embed", "hero", "search", "table", "video"]
+  }
+}
